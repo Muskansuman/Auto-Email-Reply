@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kelvin Support | Inbox review</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><div class="brand-mark" aria-hidden="true">K</div><div><strong>Kelvin Support</strong><span>Customer operations</span></div></div>
+  <div class="top-actions"><a href="CLIENT_NOTE.md" target="_blank" rel="noopener">Client note</a><a href="source-code.zip" download>Source &amp; tests</a><span class="status"><i></i> Review only</span></div>
+</header>
+<main>
+  <section class="intro">
+    <div><div class="eyebrow">SUPPORT INBOX / HISTORICAL REPLAY</div><h1>Inbox review</h1><p>Ticket-backed drafts and a clear next step for every message.</p></div>
+    <div class="actions"><button id="download" class="secondary" disabled>Export review JSON</button><button id="run" class="primary" disabled>Run sample inbox</button></div>
+  </section>
+  <div class="notice"><div class="notice-symbol" aria-hidden="true">i</div><div><strong>No messages are sent.</strong> This replay uses fictional email received 11 Dec 2026 and the 07:00 IST ticket snapshot. Verify the sender and live record before a real reply.</div></div>
+  <section id="metrics" class="metrics" aria-label="Disposition filters"></section>
+  <div class="workspace">
+    <section class="inbox panel" aria-label="Review queue">
+      <div class="panel-head"><div><h2>Review queue</h2><p id="queue-info">Loading sample…</p></div><select id="sort" aria-label="Sort messages"><option value="priority">Priority first</option><option value="chronological">Receipt order</option></select></div>
+      <div class="search"><span aria-hidden="true">⌕</span><input type="search" id="search" placeholder="Search subject, ID or ticket…" aria-label="Search messages"></div>
+      <div id="rows" class="rows"></div>
+    </section>
+    <section class="detail panel" id="detail" aria-label="Selected message"><div class="empty">Run the sample inbox to see decisions.</div></section>
+  </div>
+  <footer><span>Policy <span id="policy">status-review-v1</span> · no model API · no credentials</span><span>Fictional sample, personal identifiers redacted · session-only review decisions</span></footer>
+</main>
+<script type="module" src="app.mjs"></script>
+</body>
+</html>
