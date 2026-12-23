@@ -1,19 +1,19 @@
 # To: Head of Customer Operations, Kelvin Home Appliances
-**Subject: Monday's support-inbox pilot**
+**Subject: Monday’s support pilot**
 
 Hi,
 
-I agree the team should spend less time looking up routine service requests. For Monday, I would put a review-first assistant in front of your three agents, rather than give software permission to send replies to every customer.
+Three cases need your team's attention first: the microwave that smelled of burning plastic, the technician accused of demanding ₹500 extra in cash, and the repeatedly leaking washer whose ticket is marked closed. Please assign these to your safety and service leads. The next-day cancellation also needs prompt dispatch attention.
 
-I ran your 24 messages against the 07:00 service-ticket export. The pilot produced nine editable, evidence-backed status drafts; seven requests for manual handling; five escalations; two potential repeat contacts that should be checked against the earlier message; and one likely sales solicitation. It gives each email a reason and a suggested owner. Nothing is sent or changed in the service system.
+For Monday, I recommend a review queue rather than automatic replies to every email. I ran all 24 messages: eight have editable status drafts, eight need manual review, five need escalation, two are possible follow-ups and one appears to be sales outreach. Each has a reason and suggested owner. Nothing is sent or changed. The assistant now drafts only for a narrow set of routine questions; unfamiliar wording goes to your team. Same-day visits need a live dispatch check.
 
-Two examples illustrate why I would not send everything to a model: a customer reported a burning smell from a microwave, and another supplied an Aadhaar number. These need a product-safety and restricted privacy workflow respectively, not a generic AI reply. Refunds cannot be verified from this export; a closed ticket may also conceal an unresolved complaint. The export records scheduled windows, not live technician locations, and carries no sender-identity or thread information. I would not disclose ticket information until the agent verifies the sender.
+The sample is from Friday, 11 December, not Thursday, and is roughly a tenth of a normal day. Ticket SR-40160 is absent from the export. Refund records, live technician locations and verified sender identities are also missing. An appointment window is not proof of arrival.
 
-**Monday:** Run in shadow/review mode, with agents checking the live ticket, editing drafts, and recording their decisions. I can show the export evidence beside each suggestion and make urgent work visible. I would agree the privacy and safety routing, approved templates, and escalation owners with you before connecting the real inbox.
+**Monday:** Have agents check the live record and sender, edit or reject drafts, and record corrections. Agree who owns urgent safety, privacy and complaint cases. Do not connect automatic sending yet.
 
-**Next:** Connect the inbox and live service system with least-privilege access, keep sensitive content out of any model, and record drafts and decisions. Measure correct routing, high-risk miss rate, draft acceptance, and time saved on a representative set of emails. Only after a signed-off pilot would I allow automatic replies for narrowly defined, authenticated, low-risk status requests, with monitoring, a kill switch and an easy fallback to the team.
+**Next:** Fourteen of the 24 emails ask about visits. Test sending confirmed appointment dates and changes proactively so customers do not have to chase them. Connect current service records with access limited to what the assistant needs. Measure missed urgent cases, correct routing, accepted drafts and time saved across a representative week. Only then consider automatic replies for verified, routine requests, with a way to stop sending immediately.
 
-The prototype uses no paid model API. It is intentionally small; it does not read attachments, verify identities, update tickets or send emails. That is the boundary I would keep for Monday.
+The pilot uses no paid model API. It cannot read attachments, verify identities or change tickets. Those limits are intentional.
 
 Thanks,  
 Arshdeep
