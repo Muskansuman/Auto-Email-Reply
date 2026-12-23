@@ -26,7 +26,7 @@ A 78-second walkthrough of Kelvin Support V2, demonstrating:
 - Persistent review decisions
 - Source code and automated tests
 
-PASTE_YOUR_GITHUB_VIDEO_URL_HERE
+https://github.com/Muskansuman/Auto-Email-Reply/blob/main/kelvin-support-v2-demo.mp4
 
 ### 🚀 Try it yourself
 
